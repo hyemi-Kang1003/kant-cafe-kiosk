@@ -7,9 +7,8 @@ menus = [
     {"id": 3, "name": "쿠키", "price": 2500},
     {"id": 4, "name": "케이크", "price": 6500},
 ]
-choice = int(input("메뉴 번호: "))
-cart = []  # 주문 내역을 담을 리스트
 
+cart = []  # 주문 내역을 담을 리스트
 print("=== 카페 키오스크 ===")
 
 # TODO 1. for문으로 menus를 돌면서 메뉴판을 출력하세요.
@@ -18,7 +17,7 @@ for menu in menus:
 print("0. 결제하기")
 
 while True:
- 
+    choice = int(input("메뉴 번호: "))
     # TODO 2. choice가 0이면 반복문을 종료하세요.
     if choice == 0:
         break
@@ -45,8 +44,10 @@ while True:
 # TODO 6. 메뉴 이름, 가격, 수량을 딕셔너리로 만들어 cart에 추가하세요.
 #         (힌트: cart.append({"name": ..., "price": ..., "count": ...}))
 
+    cart.append({"name": selected["name"], "price": selected["price"], "count": Count})
+    
 # TODO 1~6을 모두 완성한 뒤 이 줄을 지우세요. (무한 루프 방지용)
-    break
+    
 # TODO 7. cart가 비어 있으면 "주문 내역이 없습니다."를 출력하세요.
 #         비어 있지 않으면 for문으로 영수증을 출력하면서 합계를 계산하세요.
 
